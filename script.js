@@ -150,7 +150,7 @@ function renderBookmarks() {
     bookmarkList.setAttribute("aria-busy", "false");
     bookmarkStatus.textContent = bookmarks.length ? "" : "No bookmarks found.";
 
-    const pageButtons = Array.from({ length: pageCount }, (_, index) => {
+    const pageItems = Array.from({ length: pageCount }, (_, index) => {
         const pageNumber = index + 1;
         const pageButton = document.createElement("button");
         pageButton.className = "pagination-page";
@@ -164,9 +164,11 @@ function renderBookmarks() {
             currentPage = pageNumber;
             renderBookmarks();
         });
-        return pageButton;
+        const pageItem = document.createElement("li");
+        pageItem.append(pageButton);
+        return pageItem;
     });
-    bookmarkPages.replaceChildren(...pageButtons);
+    bookmarkPages.replaceChildren(...pageItems);
 }
 
 async function loadBookmarks() {
