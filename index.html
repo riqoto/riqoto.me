@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" id="document">
+
+<head>
+    <meta charset="UTF-8" id="document-charset">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="document-viewport">
+    <title id="document-title">riqoto.me</title>
+    <link rel="stylesheet" href="style.css" id="site-styles">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="assets/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+</head>
+
+<body id="page">
+    <header id="site-header">
+        <div class="col" id="profile">
+            <picture data-tooltip="north no 2 from pluto (cool anime)" id="profile-picture">
+                <img src="assets/no_north2_compressed.webp"
+                    alt="riqoto.me" width="128" height="128" loading="lazy" decoding="async" id="profile-image">
+            </picture>
+            <h1 id="profile-tagline">mostly data stuff <span class="profile-company">@[<a class="link_btn"
+                        href="https://apple.com" aria-label="Apple" id="apple-profile-link">apple.com</a>]</span></h1>
+            <div class="row" id="profile-interests">
+                <small class="section-description" id="profile-interests-label">personally like working on database
+                    engines &amp; compute libs like:</small>
+                <ul class="row" id="profile-interest-list">
+                    <li id="interest-sqlite"><small><a class="link_btn" href="https://sqlite.org"
+                                id="sqlite-link">sqlite</a></small></li>
+                    <li id="interest-pelikan"><small><a class="link_btn" href="https://pelikan.io"
+                                id="pelikan-link">pelikan</a></small></li>
+                    <li id="interest-jax"><small><a class="link_btn" href="https://jax.dev"
+                                id="jax-link">jax</a></small></li>
+                </ul>
+            </div>
+        </div>
+        <button class="cv-link link_btn" type="button" id="cv-download">
+           <a class="cv-link"> download cv
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-download preview-icon" aria-hidden="true" focusable="false" id="cv-download-icon">
+                <path d="M12 15V3" id="cv-download-arrow" />
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" id="cv-download-tray" />
+                <path d="m7 10 5 5 5-5" id="cv-download-chevron" />
+            </svg>
+            </a>
+        </button>
+    </header>
+
+    <nav class="col" aria-label="Personal links" aria-describedby="personal-links-description" id="personal-navigation">
+        <div id="personal-links-group">
+            <h2 id="personal-links-label">some links</h2>
+            <small class="section-description" id="personal-links-description">personal stuff</small>
+            <ul class="row" id="personal-links">
+                <li id="personal-link-github"><small><a class="link_btn" href="https://github.com"
+                            id="github-link">github</a></small></li>
+                <li id="personal-link-linkedin"><small><a class="link_btn" href="https://linkedin.com"
+                            id="linkedin-link">linkedin</a></small></li>
+                <li id="personal-link-twitter"><small><a class="link_btn" href="https://twitter.com"
+                            id="twitter-link">twitter</a></small></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <h1 id="bookmarks-heading">bookmarks</h1>
+        <small class="section-description" id="bookmarks-description">some of the stuff i find interesting</small>
+        <ul class="col bookmark-list" id="bookmark-list" aria-labelledby="bookmarks-heading" aria-busy="true"></ul>
+        <p class="bookmark-status" id="bookmark-status" role="status" aria-live="polite">Loading bookmarks...</p>
+        <nav class="pagination" aria-label="Bookmark pages">
+            <ol class="pagination-list" id="bookmark-pages"></ol>
+        </nav>
+    </main>
+
+    <span class="user_on" id="current-element"></span>
+    <footer id="site-footer">
+        <small id="footer-text"></small>
+    </footer>
+    <script src="script.js" id="element-inspector-script"></script>
+</body>
+
+</html>

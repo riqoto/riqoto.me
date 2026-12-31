@@ -1,0 +1,60 @@
+# Each entry: title | URL | optional description | viewed 3-5 days after publication (DD/MM/YYYY HH:MM:SS);
+How DoorDash Built a Next-Generation Real-Time Dispatch Platform |
+https://careersatdoordash.com/blog/how-doordash-built-a-next-generation-real-time-dispatch-platform/ |
+A look at how DoorDash rebuilt dispatch to handle more orders in real time. |
+25/10/2026 18:07:01;
+
+Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned |
+https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8 |
+How Netflix maps services at scale, and the tricky bits they ran into along the way. |
+18/07/2026 19:17:15;
+
+How Discord Stores Trillions of Messages |
+https://discord.com/blog/how-discord-stores-trillions-of-messages |
+How Discord moved a huge Cassandra cluster to ScyllaDB without taking the service down. |
+01/06/2026 11:08:47;
+
+PGKeeper: Building the bouncer we needed for Postgres |
+https://www.figma.com/blog/pgkeeper-building-the-bouncer-we-needed-for-postgres/ |
+Why Figma outgrew PgBouncer and how it built PGKeeper to manage Postgres connections. |
+08/05/2026 09:43:47;
+
+How and Why Netflix Built a Real-Time Distributed Graph: Part 2 |
+https://netflixtechblog.medium.com/how-and-why-netflix-built-a-real-time-distributed-graph-part-2-building-a-scalable-storage-layer-ff4a8dbd3d1f |
+A closer look at the storage layer behind Netflix's real-time graph. |
+18/11/2025 22:34:05;
+
+How and Why Netflix Built a Real-Time Distributed Graph: Part 1 |
+https://netflixtechblog.medium.com/how-and-why-netflix-built-a-real-time-distributed-graph-part-1-ingesting-and-processing-data-streams-80113e124acc |
+How Netflix turns incoming events into a live graph using Kafka and Flink. |
+18/11/2025 17:27:02;
+
+How Figma's Databases Team Lived to Tell the Scale |
+https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/ |
+How Figma split up its Postgres setup as the product and traffic kept growing. |
+18/03/2024 08:05:13;
+
+How DoorDash Migrated from Aurora Postgres to CockroachDB |
+https://thenewstack.io/how-doordash-migrated-from-aurora-postgres-to-cockroachdb/ |
+How DoorDash moved off Aurora Postgres and what changed after switching to CockroachDB. |
+09/12/2023 11:32:38;
+
+Why Discord is switching from Go to Rust |
+https://discord.com/blog/why-discord-is-switching-from-go-to-rust |
+A peek at why Go's GC caused big latency spikes and how Discord moved Read States to Rust. |
+29/08/2023 08:35:12;
+
+The growing pains of database architecture |
+https://www.figma.com/blog/how-figma-scaled-to-multiple-databases/ |
+How Figma spread data across multiple databases as traffic kept climbing. |
+08/04/2023 19:41:44;
+
+Why Uber Engineering Switched from Postgres to MySQL |
+https://www.uber.com/us/en/blog/postgres-to-mysql-migration/ |
+Why Uber moved parts of its stack from Postgres to MySQL, including the trade-offs. |
+30/07/2016 16:26:14;
+
+Designing Schemaless, Uber Engineering's Scalable Datastore Using MySQL |
+https://www.uber.com/blog/schemaless-part-one-mysql-datastore/ |
+How Uber built Schemaless on top of MySQL to handle growing trip data. |
+16/01/2016 15:37:17;
