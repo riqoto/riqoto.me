@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8" id="document-charset">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" id="document-viewport">
-    <title id="document-title">riqoto.me</title>
+    <title id="document-title">riqoto.me | Data and databases</title>
+    <meta name="description"
+        content="Personal page of riqoto.me, with links, interests, and bookmarks about databases and computing.">
+    <meta name="theme-color" content="#ffffff">
     <link rel="stylesheet" href="style.css" id="site-styles">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
@@ -15,7 +18,8 @@
         <div class="col" id="profile">
             <picture data-tooltip="north no 2 from pluto (cool anime)" id="profile-picture">
                 <img src="assets/no_north2_compressed.webp"
-                    alt="riqoto.me" width="128" height="128" loading="lazy" decoding="async" id="profile-image">
+                    alt="North No. 2 from Pluto" width="128" height="128" fetchpriority="high" decoding="async"
+                    id="profile-image">
             </picture>
             <h1 id="profile-tagline">mostly data stuff <span class="profile-company">@[<a class="link_btn"
                         href="https://apple.com" aria-label="Apple" id="apple-profile-link">apple.com</a>]</span></h1>
@@ -32,8 +36,8 @@
                 </ul>
             </div>
         </div>
-        <button class="cv-link link_btn" type="button" id="cv-download">
-           <a class="cv-link"> download cv
+        <button disabled class="cv-link link_btn" type="button" id="cv-download">
+            download cv
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
                 class="lucide lucide-download preview-icon" aria-hidden="true" focusable="false" id="cv-download-icon">
@@ -41,7 +45,6 @@
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" id="cv-download-tray" />
                 <path d="m7 10 5 5 5-5" id="cv-download-chevron" />
             </svg>
-            </a>
         </button>
     </header>
 
@@ -61,7 +64,7 @@
     </nav>
 
     <main id="main-content">
-        <h1 id="bookmarks-heading">bookmarks</h1>
+        <h2 id="bookmarks-heading">bookmarks</h2>
         <small class="section-description" id="bookmarks-description">some of the stuff i find interesting</small>
         <ul class="col bookmark-list" id="bookmark-list" aria-labelledby="bookmarks-heading" aria-busy="true"></ul>
         <p class="bookmark-status" id="bookmark-status" role="status" aria-live="polite">Loading bookmarks...</p>

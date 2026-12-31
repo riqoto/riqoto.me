@@ -116,6 +116,7 @@ function createBookmarkItem(bookmark, index) {
     link.setAttribute("aria-label", bookmark.title);
     link.id = `bookmark-link-${index + 1}`;
     link.target = "_blank";
+    link.rel = "noopener noreferrer";
     title.append(link);
     
     details.append(title);
